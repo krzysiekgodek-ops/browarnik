@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domowy Browarnik - EBRA - Już wkrótce</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root {
+            --ebra-accent: #c47b0a;
+            --ebra-accent-glow: rgba(196, 123, 10, 0.15);
+        }
+        .coming-soon-hero {
+            min-height: 70vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(15,14,12,0.85), rgba(15,14,12,0.85)), url('https://ebra.pl/img/banner_browarnik.png');
+            background-size: cover;
+            background-position: center;
+            border-radius: 20px;
+            padding: 2rem;
+            border: 1px solid var(--ebra-border);
+            margin-top: 1rem;
+        }
+        .coming-soon-title { font-size: clamp(2.5rem, 8vw, 4rem); margin-bottom: 1rem; color: var(--ebra-gold); }
+        .coming-soon-tag { background: var(--ebra-accent); color: #1a1000; padding: 4px 15px; border-radius: 100px; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.1em; margin-bottom: 1.5rem; display: inline-block; }
+        .coming-soon-desc { max-width: 500px; color: var(--ebra-text-dim); font-size: 1.1rem; line-height: 1.6; margin-bottom: 2rem; }
+    </style>
+</head>
+<body>
+    <div class="ebra-app-container">
+        <header class="ebra-header">
+            <a href="https://ebra.pl" class="ebra-logo-link">
+                <span class="ebra-logo-gear">⚙</span>
+                <span class="ebra-logo-text">DOMOWY BROWARNIK</span>
+            </a>
+            <div class="ebra-badge">Wkrótce otwarcie</div>
+        </header>
+        <main class="coming-soon-hero">
+            <span class="coming-soon-tag">WARZYMY NOWY KOD</span>
+            <h1 class="coming-soon-title playfair">Domowy Browarnik</h1>
+            <p class="coming-soon-desc">
+                Twoje piwo zasługuje na idealne proporcje. <br>
+                Pracujemy nad kalkulatorami chmielenia, wydajności i refermentacji.
+            </p>
+            <div style="font-style: italic; color: var(--ebra-accent); font-size: 0.9rem;">
+                "Dobre piwo to fizyka i chemia w jednym kuflu... my damy Ci do tego formuły."
+            </div>
+            <a href="https://ebra.pl" class="ebra-btn" style="width: auto; margin-top: 3rem; text-decoration: none;">
+                Powrót do portalu
+            </a>
+        </main>
+        <footer style="text-align: center; margin-top: 3rem; color: var(--ebra-text-dim); font-size: 0.8rem; padding: 2rem;">
+            &copy; 2024 EBRA Kalkulatory. Wszystkie prawa zastrzeżone.
+        </footer>
+    </div>
+</body>
+</html>
